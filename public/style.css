@@ -1,0 +1,91 @@
+/* ===== RESET ===== */
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f5f6fa;
+}
+
+/* ===== LOGIN / REGISTER CENTER ===== */
+.auth-body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.auth-box{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    width:300px;
+    text-align:center;
+}
+
+.auth-box input{
+    width:90%;
+    padding:10px;
+    margin:10px 0;
+}
+
+.auth-box button{
+    padding:10px 15px;
+    margin-top:10px;
+    cursor:pointer;
+}
+
+/* ===== DASHBOARD ===== */
+.container{
+    display:flex;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:220px;
+    height:100vh;
+    background:#2f80ed;
+    color:white;
+    padding:20px;
+}
+
+.sidebar h2{
+    margin-bottom:20px;
+}
+
+.sidebar button{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:none;
+    border-radius:6px;
+    background:white;
+    color:#2f80ed;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* CONTENT */
+.content{
+    flex:1;
+    padding:20px;
+}
+
+.section{
+    padding:10px;
+}
+
+/* TABLE */
+table{
+    margin-top:20px;
+    width:80%;
+    border-collapse:collapse;
+}
+
+table, th, td{
+    border:1px solid #ccc;
+}
+
+th, td{
+    padding:10px;
+    text-align:center;
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>Expense Tracker</h2>
+
+        <button onclick="showSection('home')">🏠 Home</button>
+        <button onclick="showSection('monthly')">📅 Monthly</button>
+        <button onclick="showSection('yearly')">📊 Yearly</button>
+
+        <button onclick="logout()">🚪 Logout</button>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="content">
+
+        <!-- HOME -->
+        <div id="home" class="section">
+            <h1>💰 Welcome to Expense Tracker 💰</h1>
+            <p>Manage your money smartly 📊</p>
+        </div>
+
+        <!-- MONTHLY -->
+        <div id="monthly" class="section" style="display:none;">
+            <h2>Monthly Expenses</h2>
+
+            <input id="amount" placeholder="Amount">
+            <input id="category" placeholder="Category">
+
+            <button onclick="addExpense()">Add Expense</button>
+            <button onclick="showTotal()">Show Total</button>
+
+            <h3>Total: ₹ <span id="total">0</span></h3>
+
+            <table id="table"></table>
+        </div>
+
+        <!-- YEARLY -->
+        <div id="yearly" class="section" style="display:none;">
+            <h2>Yearly Expenses</h2>
+            <table id="yearTable"></table>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
